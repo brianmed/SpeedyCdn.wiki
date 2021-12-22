@@ -13,13 +13,13 @@ The following image operations are supported:
 * border
     * Color [required]
 
-    Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa. 
+        Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa. 
 
     * Thickness [required]
 
-    Four integers provided in the following format: ##,##,##,##
+        Four integers provided in the following format: ##,##,##,##
 
-    They represent the left, top, right, and bottom lengths.
+        They represent the left, top, right, and bottom lengths.
 
     * Placement
 
