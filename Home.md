@@ -6,10 +6,10 @@ Edge servers support:
     * Multiple image operations are supported (such as resize and Text watermark)
 * Pulling Origin static files on disk
 * Pulling S3 images via the Origin
-**Multiple image operations are supported (such as resize and Text watermark)
+    * Multiple image operations are supported (such as resize and Text watermark)
 * Creating QR codes
-** Custom text
-** Custom width and height
+    * Custom text
+    * Custom width and height
 * Pulling display urls from the Origin
 * Pulling uuid urls from the Origin
 * Somewhat configurable cache
