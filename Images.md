@@ -14,15 +14,15 @@ So, accessing "http://IP:80/v1/images/tux.png?resize.WH=800x800" in the browser 
  
 `border.Color`
 
-    Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa.
+Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa.
 
 `border.Thickness`
 
-    Four integers provided in the following format: ##,##,##,##
+Four integers provided in the following format: ##,##,##,##
 
-    They represent the left, top, right, and bottom lengths.
+They represent the left, top, right, and bottom lengths.
 
-## Optional
+**Optional**
 
 `border.Placement`
 
