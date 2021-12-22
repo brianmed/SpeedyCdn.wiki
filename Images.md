@@ -23,13 +23,13 @@ The following image operations are supported:
 
     * Placement
 
-    Either the word "Extend" or "Overlay".
+        Either the word "Extend" or "Overlay".
 
-    Extend will create a larger image with the provided Color and Thickness.
+        Extend will create a larger image with the provided Color and Thickness.
 
-    Overlay will place the border over the current image.
+        Overlay will place the border over the current image.
 
-    Extend is the default.
+        Extend is the default.
 
 * crop
 * flip
