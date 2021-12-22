@@ -1,4 +1,4 @@
-Currently, png and jpeg have been tested.
+# Summary
 
 For both disk and s3 images, multiple image operations are supported.  Every image operation is given via query parameters.  For example,  the below curl command will download tux.png and resize the width and height using the given query parameter "resize.WH=800x800".
 
@@ -8,28 +8,31 @@ $ curl 'http://IP:80/v1/images/tux.png?resize.WH=800x800'
 
 So, accessing "http://IP:80/v1/images/tux.png?resize.WH=800x800" in the browser will retrieve tux.png from the Origin, resize on the Edge, and display in the browser.
 
-The following image operations are supported:
+# Supported Operations
 
-* border
-    * Color [required]
+## Required
+ 
+`border.Color`
 
-        Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa. 
+    Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa.
 
-    * Thickness [required]
+`border.Thickness`
 
-        Four integers provided in the following format: ##,##,##,##
+    Four integers provided in the following format: ##,##,##,##
 
-        They represent the left, top, right, and bottom lengths.
+    They represent the left, top, right, and bottom lengths.
 
-    * Placement
+## Optional
 
-        Either the word "Extend" or "Overlay".
+`border.Placement`
 
-        Extend will create a larger image with the provided Color and Thickness.
+    Either the word "Extend" or "Overlay".
 
-        Overlay will place the border over the current image.
+    Extend will create a larger image with the provided Color and Thickness.
 
-        Extend is the default.
+    Overlay will place the border over the current image.
+
+    Extend is the default.
 
 * crop
 * flip
@@ -38,3 +41,5 @@ The following image operations are supported:
 * resize
 * rotate
 * smartcrop
+
+Currently, png and jpeg have been tested.
