@@ -3,7 +3,7 @@ SpeedyCdn is an on-premise CDN that supports Origin and Edge servers.  The Origi
 Edge servers support:
 
 * Pulling Origin images on disk
-** Multiple image operations are supported (such as resize and Text watermark)
+    * Multiple image operations are supported (such as resize and Text watermark)
 * Pulling Origin static files on disk
 * Pulling S3 images via the Origin
 **Multiple image operations are supported (such as resize and Text watermark)
