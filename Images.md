@@ -10,7 +10,7 @@ So, accessing "http://IP:80/v1/images/tux.png?resize.WH=800x800" in the browser 
 
 # Supported Operations
 
-## Required
+**Required**
  
 `border.Color`
 
