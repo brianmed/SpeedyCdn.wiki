@@ -11,8 +11,7 @@ Edge servers support:
     * Custom text
     * Custom width and height
 * Pulling display urls from the Origin
-* Pulling uuid urls from the Origin
-* Somewhat configurable cache
+* Somewhat configurable edge cache
 * Restricting urls and query Parameters with HMAC256 signatures
 
 Origin servers support:
