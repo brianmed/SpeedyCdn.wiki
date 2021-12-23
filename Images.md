@@ -68,7 +68,7 @@ Changes the orientation of the image by flipping Horizontally, Vertically, or no
 
 One of "Horizontal", "None", or "Vertical".
 
-* label
+## label
 
 Adds a text label to the image.  Also called a watermark by some.
 
@@ -85,6 +85,34 @@ The actual string burned onto the image.
 Which font should be used.  Arial is the default.
 
 `label.FontStyle`
+
+The specific style for the font.  Currently, only one can be applied.  The valid values are Bold, BoldItalic, Italic, Regular.
+
+The default is Regular.
+
+`label.FontSize`
+
+The size of the font.  Default is 18.
+
+`label.TextColor`
+
+The color for the font used by the text.  
+
+Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa.
+
+`label.OutlineColor`
+
+The color for the outline around the text.  If not specified, then no outline.
+
+`label.OutlineSize`
+
+The size of the outline around the text.
+
+Default is 1.
+
+`label.Gravity`
+
+Where on the image the anchor coordinate is.  Can be one of "Center", "North", "NorthEast", "East", "SouthEast", "South", "SouthWest", "West", "NorthWest".
 
 * replacecolor
 * resize
