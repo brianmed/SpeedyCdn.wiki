@@ -8,7 +8,15 @@ $ curl 'http://IP:80/v1/images/tux.png?resize.WH=800x800'
 
 So, accessing "http://IP:80/v1/images/tux.png?resize.WH=800x800" in the browser will retrieve tux.png from the Origin, resize on the Edge, and display in the browser.
 
+# Pipelines
+
+An image operation can be specified multiple times in the same set of query parameters.  For example, a label can be specified multiple times for placing multiple strings on the image.  Here is a specific example "?label.Text=Tux&label.OutlineColor=Purple&label.Text=Rocks&label.Gravity=SouthEast".
+
+The pipeline knows when to start a new image operation when all required parameters and optional parameters for a specific operation have been specified.  So, the ordering is required parameters first, then optional parameters.  Once the next required parameter is found, then a new operation in the pipeline starts.
+
 # Supported Operations
+
+## border
 
 **Required**
  
@@ -34,9 +42,50 @@ Overlay will place the border over the current image.
 
 Extend is the default.
 
-* crop
-* flip
+## crop
+
+**Required**
+
+`crop.WH`
+
+The width and height for the crop.  For example, "500x500".
+
+`crop.XY`
+
+Coordinate where crop starts.  Specified as "100x100".
+
+**Optional**
+
+None
+
+## flip
+
+Changes the orientation of the image by flipping Horizontally, Vertically, or not at all.
+
+**Required**
+
+`flip.Mode`
+
+One of "Horizontal", "None", or "Vertical".
+
 * label
+
+Adds a text label to the image.  Also called a watermark by some.
+
+**Required**
+
+`label.Text`
+
+The actual string burned onto the image.
+
+**Optional**
+
+`label.FontName`
+
+Which font should be used.  Arial is the default.
+
+`label.FontStyle`
+
 * replacecolor
 * resize
 * rotate
