@@ -104,6 +104,8 @@ Either a human readable color is provided (such as Purple and Yellow) or rgb, rg
 
 The color for the outline around the text.  If not specified, then no outline.
 
+Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa.
+
 `label.OutlineSize`
 
 The size of the outline around the text.
@@ -114,9 +116,62 @@ Default is 1.
 
 Where on the image the anchor coordinate is.  Can be one of "Center", "North", "NorthEast", "East", "SouthEast", "South", "SouthWest", "West", "NorthWest".
 
-* replacecolor
-* resize
-* rotate
-* smartcrop
+## replacecolor
+
+Translates a specific color (or Transparent) into a new color.
+
+**Required**
+
+`replacecolor.OldColor`
+
+The original color in the image that will be replaced.  Can be Transparent.
+
+Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa.
+
+`replacecolor.NewColor`
+
+The replacement color.  Can be Transparent.
+
+Either a human readable color is provided (such as Purple and Yellow) or rgb, rgba, rrggbb, or rrggbbaa.
+
+**Optional**
+
+`replacecolor.Difference`
+
+How "far apart" the colors can be and still be replaced.
+
+## resize
+
+Takes an image and changes the width and height into the specified lengths.
+
+**Required**
+
+`resize.WH`
+
+The particular width and height of the image after resizing.
+
+## rotate
+
+Spins the image like punching a pencil through a piece of paper and rotating clockwise.
+
+**Required**
+
+`rotate.Mode`
+
+Which method should be used for rotating.  Can be  None, Rotate180, Rotate270, Rotate90.
+
+**Optional**
+
+None
+
+## smartcrop
+
+Finds an interesting region and crops there.  Pretty cool when it works.
+
+**Required**
+
+`smartcrop.WH`
+
+Desired width and height for the cropping.
 
 Currently, png and jpeg have been tested.
